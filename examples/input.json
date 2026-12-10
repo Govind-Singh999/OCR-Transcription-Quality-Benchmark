@@ -1,0 +1,10 @@
+[
+  {
+    "reference": "sample invoice",
+    "hypothesis": "sample inv0ice"
+  },
+  {
+    "reference": "total due",
+    "hypothesis": "total due"
+  }
+]

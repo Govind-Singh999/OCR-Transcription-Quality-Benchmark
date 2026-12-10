@@ -1,0 +1,19 @@
+Local Python 3.13.5
+test_bound (test_ocr_metrics.Tests.test_bound) ... ok
+test_corpus (test_ocr_metrics.Tests.test_corpus) ... ok
+test_deletion (test_ocr_metrics.Tests.test_deletion) ... ok
+test_empty (test_ocr_metrics.Tests.test_empty) ... ok
+test_exact (test_ocr_metrics.Tests.test_exact) ... ok
+test_insertion (test_ocr_metrics.Tests.test_insertion) ... ok
+test_invalid (test_ocr_metrics.Tests.test_invalid) ... ok
+test_over_one (test_ocr_metrics.Tests.test_over_one) ... ok
+test_substitution (test_ocr_metrics.Tests.test_substitution) ... ok
+test_unicode (test_ocr_metrics.Tests.test_unicode) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.000s
+
+OK
+
+CLI exit 0; examples/output.json contains actual output.
+Remote CI not executed.

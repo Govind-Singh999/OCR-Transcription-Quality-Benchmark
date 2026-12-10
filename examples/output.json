@@ -1,0 +1,9 @@
+{
+  "pairs": 2,
+  "character_edits": 1,
+  "reference_characters": 23,
+  "word_edits": 1,
+  "reference_words": 4,
+  "cer": 0.043478260869565216,
+  "wer": 0.25
+}
